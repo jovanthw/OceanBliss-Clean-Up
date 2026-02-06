@@ -1,0 +1,249 @@
+/* General Body and Font Styles for Report an Issue Page */
+body {
+    margin: 0;
+    font-family: 'Open Sans', Arial, sans-serif;
+    background-color: #f4f7f6; /* Light grey background */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Header/Navbar (Adapted for this page) --- */
+.navbar {
+    background-color: #FFFFFF; /* White background for header */
+    color: #32527D; /* Dark blue text color */
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05); /* Subtle shadow */
+}
+
+.navbar .container {
+    max-width: 900px; /* Match form container width */
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .logo img {
+    height: 30px; /* Adjust logo size */
+    margin-right: 10px;
+}
+
+.navbar .logo span {
+    font-weight: bold;
+    font-size: 1.2em;
+    letter-spacing: 0.5px;
+    color: #32527D; /* Logo text color */
+}
+
+.navbar .nav-links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-left: 20px;
+}
+
+.navbar .nav-links a {
+    color: #32527D; /* Dark blue link color */
+    text-decoration: none;
+    font-size: 1em;
+    transition: color 0.3s ease;
+    font-weight: 600;
+}
+
+.navbar .nav-links a:hover {
+    color: #4A90E2; /* Lighter blue on hover */
+}
+
+/* --- Report Page Specific Styles --- */
+.report-page-container {
+    max-width: 900px; /* Max width for content area */
+    margin: 40px auto; /* Spacing from header and center alignment */
+    padding: 0 20px;
+    box-sizing: border-box; /* Include padding in width */
+}
+
+.report-page-container h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.8em;
+    color: #32527D;
+    margin-bottom: 10px;
+    text-align: left; /* Align title to left */
+}
+
+.report-page-container .intro-text {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.report-form {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); /* Similar shadow to login/register */
+    padding: 35px;
+    text-align: left; /* Align form elements to the left */
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.95em;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="date"]:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #4A90E2;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+.form-group textarea {
+    resize: vertical; /* Allow vertical resizing of textarea */
+    min-height: 120px;
+}
+
+/* Style for the date input's calendar icon if it were a custom one */
+.form-group.date-group {
+    position: relative; /* For custom icon positioning if needed */
+}
+
+/* For system generated date input calendar icon */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    color: rgba(0, 0, 0, 0); /* Hide default arrow */
+    opacity: 1;
+    display: block;
+    background: url('images/calendar-icon.png') no-repeat center center; /* Custom calendar icon */
+    background-size: 20px; /* Adjust size of icon */
+    width: 25px; /* Clickable area */
+    height: 25px;
+    cursor: pointer;
+    position: absolute;
+    right: 15px; /* Position icon inside input */
+    top: 50%;
+    transform: translateY(-50%);
+}
+/* For Firefox */
+input[type="date"] {
+    -moz-appearance: none; /* Remove default styling for Firefox */
+    -webkit-appearance: none; /* Remove default styling for Chrome/Safari */
+    appearance: none;
+    padding-right: 40px; /* Make space for the icon */
+    /* Add the custom icon for Firefox if needed, using similar background properties */
+}
+
+
+.btn-submit {
+    background-color: #4A90E2; /* Blue color for Submit button */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block; /* Make button take full width */
+    width: 100%;
+    max-width: 200px; /* Limit button width as per image */
+    margin: 30px auto 0; /* Center button and add top margin */
+}
+
+.btn-submit:hover {
+    background-color: #357ABD;
+}
+
+/* Messages (Success/Error) */
+.success-message,
+.error-message {
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+    text-align: center;
+}
+
+.success-message {
+    background-color: #e6ffe6;
+    color: green;
+    border: 1px solid green;
+}
+
+.error-message {
+    background-color: #ffe6e6;
+    color: red;
+    border: 1px solid red;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .navbar .nav-links {
+        margin-left: auto; /* Push back to home link to the right */
+    }
+
+    .report-page-container h1 {
+        font-size: 2.2em;
+        text-align: center;
+    }
+
+    .report-page-container .intro-text {
+        font-size: 1em;
+        text-align: center;
+    }
+
+    .report-form {
+        padding: 20px;
+    }
+
+    .btn-submit {
+        max-width: 100%; /* Full width button on small screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .report-page-container {
+        margin-top: 20px;
+        padding: 0 15px;
+    }
+
+    .report-page-container h1 {
+        font-size: 1.8em;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px;
+    }
+}

@@ -1,0 +1,248 @@
+/* General Body Styles for Volunteer Page */
+body {
+    margin: 0;
+    font-family: 'Open Sans', Arial, sans-serif;
+    background-color: #eef6fc; /* Light blue background as seen in image_53828a.jpg */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Consistent Header/Navbar --- */
+.navbar {
+    background-color: #FFFFFF;
+    color: #32527D;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.navbar .container {
+    max-width: 1200px; /* Wider for full navigation */
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .logo img {
+    height: 30px;
+    margin-right: 10px;
+}
+
+.navbar .logo span {
+    font-weight: bold;
+    font-size: 1.2em;
+    letter-spacing: 0.5px;
+    color: #32527D;
+}
+
+.navbar .nav-links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-left: 30px;
+}
+
+.navbar .nav-links a {
+    color: #32527D;
+    text-decoration: none;
+    font-size: 1em;
+    transition: color 0.3s ease;
+    font-weight: 600; /* As seen in the images */
+}
+
+.navbar .nav-links a:hover {
+    color: #4A90E2;
+}
+
+.mobile-menu-icon {
+    display: none; /* Hidden by default on desktop */
+}
+
+/* --- Volunteer Page Specific Styles --- */
+.volunteer-page-container {
+    max-width: 1000px; /* Adjust max-width as per image layout */
+    margin: 50px auto; /* Spacing from header and center alignment */
+    padding: 0 20px;
+    text-align: center; /* Center the main title and intro text */
+}
+
+.volunteer-page-container h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.8em;
+    color: #32527D;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.volunteer-page-container .intro-text {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 40px;
+    line-height: 1.5;
+}
+
+.opportunity-cards-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Allow cards to wrap to next line on smaller screens */
+    gap: 30px; /* Space between cards */
+    margin-bottom: 50px;
+}
+
+.opportunity-card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Subtle shadow */
+    padding: 30px;
+    width: calc(33.33% - 20px); /* Three cards per row, adjust for gap */
+    min-width: 280px; /* Minimum width before stacking */
+    box-sizing: border-box;
+    text-align: left; /* Align text within card to left */
+    display: flex; /* Use flexbox for internal layout */
+    flex-direction: column; /* Stack contents vertically */
+    justify-content: space-between; /* Push button to bottom */
+}
+
+.opportunity-card h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.6em;
+    color: #32527D;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.opportunity-card .description {
+    font-size: 0.95em;
+    color: #666;
+    margin-bottom: 20px;
+    flex-grow: 1; /* Allows description to take up available space */
+}
+
+.opportunity-card .details {
+    font-size: 0.9em;
+    color: #444;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.opportunity-card .btn-primary {
+    background-color: #4A90E2; /* Blue button color */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none; /* For the <a> tag */
+    display: inline-block; /* Allow it to sit inside the card */
+    width: auto; /* Button width adjusts to content */
+    align-self: flex-start; /* Align button to the left within the flex column */
+    transition: background-color 0.3s ease;
+}
+
+.opportunity-card .btn-primary:hover {
+    background-color: #357ABD;
+}
+
+.back-to-home-section {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.back-to-home-link {
+    font-size: 1.1em;
+    color: #32527D;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.back-to-home-link:hover {
+    color: #4A90E2;
+    text-decoration: underline;
+}
+
+/* Messages (Success/Error) */
+.success-message,
+.error-message {
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+    text-align: center;
+}
+
+.success-message {
+    background-color: #e6ffe6;
+    color: green;
+    border: 1px solid green;
+}
+
+.error-message {
+    background-color: #ffe6e6;
+    color: red;
+    border: 1px solid red;
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .opportunity-card {
+        width: calc(50% - 25px); /* Two cards per row */
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar .nav-links {
+        display: none; /* Hide traditional nav links */
+    }
+
+    .navbar .mobile-menu-icon {
+        display: block; /* Show mobile menu icon */
+    }
+
+    .volunteer-page-container h1 {
+        font-size: 2.2em;
+    }
+
+    .volunteer-page-container .intro-text {
+        font-size: 1em;
+    }
+
+    .opportunity-card {
+        width: 100%; /* One card per row */
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .volunteer-page-container {
+        margin-top: 30px;
+        padding: 0 15px;
+    }
+
+    .volunteer-page-container h1 {
+        font-size: 1.8em;
+    }
+
+    .opportunity-card h2 {
+        font-size: 1.4em;
+    }
+
+    .opportunity-card .btn-primary {
+        width: 100%;
+        text-align: center;
+    }
+}

@@ -1,0 +1,762 @@
+/* Global Body and Font Styles */
+body {
+    margin: 0;
+    font-family: 'Open Sans', Arial, sans-serif; /* Default body font */
+    background-color: #f4f7f6; /* Light grey background for general pages */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Global Container for Centering Content */
+.container {
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+   
+    
+}
+
+
+.navbar {
+    background-color: #FFFFFF;
+    color: #32527D;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.navbar .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none; /* If logo becomes a link */
+}
+
+.navbar .logo img {
+    height: 30px;
+    margin-right: 10px;
+}
+
+.navbar .logo span {
+    font-weight: bold;
+    font-size: 1.2em;
+    letter-spacing: 0.5px;
+    color: #32527D;
+    font-family: 'Montserrat', sans-serif; /* Logo text font */
+}
+
+.navbar .nav-links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-left: 30px;
+}
+
+.navbar .nav-links a {
+    color: #32527D;
+    text-decoration: none;
+    font-size: 1em;
+    transition: color 0.3s ease;
+    font-weight: 600; /* As seen in the images */
+    position: relative; /* For active state underline */
+}
+
+.navbar .nav-links a:hover {
+    color: #4A90E2;
+}
+
+
+.navbar .nav-links li.active a {
+    color: #4A90E2;     border-bottom: 2px solid #4A90E2; 
+    padding-bottom: 5px; 
+}
+
+.mobile-menu-icon {
+    display: none; 
+  
+}
+
+main {
+    min-height: calc(100vh - 100px); 
+    padding-bottom: 50px; 
+}
+
+
+.hero-section {
+    background-color: #32527D; 
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero-section .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px; /* Space between text and image */
+}
+
+.hero-content {
+    flex: 1;
+    text-align: left;
+    max-width: 50%; /* Content width on desktop */
+}
+
+.hero-content h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn-hero {
+    background-color: #4A90E2; /* Light blue button */
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-hero:hover {
+    background-color: #357ABD;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: right;
+    max-width: 50%; /* Image width on desktop */
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Features Section (Homepage Specific) --- */
+.features-section {
+    padding: 60px 0;
+    background-color: #f4f7f6; 
+}
+
+.features-section h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5em;
+    color: #32527D;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.features-grid {
+    display: flex;
+    flex-direction: column
+    justify-content: center;
+    padding-left: 250px;
+    flex-wrap: nowrap;  
+    gap: 30px;
+    overflow-x: auto; 
+    padding-bottom: 10px; /* Add some padding for scrollbar if it appears */
+}
+
+.feature-item {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    padding: 30px;
+    text-align: center;
+    flex: 0 0 350px; /* Do not grow, do not shrink, initial size 350px */
+    max-width: 350px; /* Max width to keep them from getting too wide */
+    box-sizing: border-box;
+    text-decoration: none; /* Remove underline for links */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.feature-icon {
+    margin-bottom: 20px;
+}
+
+.feature-icon img {
+    height: 70px; /* Icon size */
+    width: auto;
+}
+
+.feature-item h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5em;
+    color: #32527D;
+    margin-bottom: 15px;
+}
+
+.feature-item p {
+    font-size: 1em;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Specific Feature Item Colors (matching original image colors) */
+.feature-item.volunteer-item {
+    background-color: #388E3C; /* Greenish background for volunteer */
+    color: white; /* Text color for the volunteer box */
+}
+
+.feature-item.volunteer-item h3,
+.feature-item.volunteer-item p {
+    color: white; /* Text color for the volunteer box */
+}
+
+
+footer {
+    background-color: #2c3e50; /* Darker blue/grey background for footer */
+    color: #ecf0f1; /* Light text color */
+    padding: 50px 0 20px; /* Top padding, bottom padding for copyright */
+    font-size: 0.9em;
+}
+
+footer .footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Allow columns to wrap on smaller screens */
+    gap: 30px; /* Space between columns */
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Separator line */
+    margin-bottom: 20px;
+}
+
+footer .footer-column {
+    flex: 1; /* Each column takes equal space */
+    min-width: 180px; /* Minimum width before wrapping */
+    box-sizing: border-box;
+}
+
+footer .footer-column h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2em;
+    color: #7ED6DF; /* A slightly brighter blue for headings */
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+footer .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer .footer-column ul li {
+    margin-bottom: 10px;
+}
+
+footer .footer-column ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer .footer-column ul li a:hover {
+    color: #4A90E2; /* Hover color */
+    text-decoration: underline;
+}
+
+footer .footer-bottom {
+    text-align: center;
+    color: #bdc3c7; /* Lighter grey for bottom text */
+}
+
+footer .footer-bottom .copyright {
+    margin-bottom: 5px;
+}
+
+footer .footer-bottom .tagline {
+    font-style: italic;
+    font-size: 0.85em;
+}
+
+
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.95em;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="date"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus,
+.form-group input[type="password"]:focus,
+.form-group input[type="date"]:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #4A90E2;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+.form-group textarea {
+    resize: vertical; /* Allow vertical resizing of textarea */
+    min-height: 120px;
+}
+
+/* Calendar icon for date input (adjust path if needed) */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    color: rgba(0, 0, 0, 0); /* Hide default arrow */
+    opacity: 1;
+    display: block;
+    background: url('images/calendar-icon.png') no-repeat center center; /* Custom calendar icon */
+    background-size: 20px; /* Adjust size of icon */
+    width: 25px; /* Clickable area */
+    height: 25px;
+    cursor: pointer;
+    position: absolute; /* Needs parent with position:relative */
+    right: 15px; /* Position icon inside input */
+    top: 50%;
+    transform: translateY(-50%);
+}
+.form-group.date-group {
+    position: relative; /* Needed for positioning the calendar icon */
+}
+
+
+/* General button styles (apply to all buttons, then override for specifics) */
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none; /* For <a> tags acting as buttons */
+    display: inline-block; /* For <a> tags */
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.btn-primary { /* Primary action button style */
+    background-color: #4A90E2;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #357ABD;
+}
+
+/* Specific button styles (e.g., from Events, Report, Volunteer pages) */
+.btn-submit { /* Submit button on forms */
+    background-color: #4A90E2;
+    color: white;
+    padding: 15px 30px; /* Larger padding for main submit buttons */
+    display: block; /* Make it a block element */
+    width: 100%;
+    max-width: 200px; /* Max width as per image */
+    margin: 30px auto 0; /* Center button */
+}
+
+.btn-submit:hover {
+    background-color: #357ABD;
+}
+
+.btn-add-event {
+    background-color: #4CAF50; /* Green Add Event button */
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.95em;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-add-event:hover {
+    background-color: #45a049;
+}
+
+.btn-edit {
+    background-color: #FFC107; /* Yellow Edit button */
+    color: #333;
+    padding: 8px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-edit:hover {
+    background-color: #e0a800;
+}
+
+.btn-delete {
+    background-color: #F44336; /* Red Delete button */
+    color: white;
+    padding: 8px 18px;
+    border: none; /* Ensure no default button border */
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-delete:hover {
+    background-color: #da190b;
+}
+
+.btn-cancel {
+    background-color: #cccccc; /* Grey Cancel button */
+    color: #333;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 600;
+    display: inline-block;
+    margin-left: 20px; /* Space from other buttons */
+    transition: background-color 0.3s ease;
+}
+
+.btn-cancel:hover {
+    background-color: #b0b0b0;
+}
+
+
+/* --- Message Styles (Success/Error Banners) --- */
+.success-message,
+.error-message {
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+    text-align: center;
+}
+
+.success-message {
+    background-color: #d4edda; /* Light green */
+    color: #155724; /* Dark green */
+    border: 1px solid #c3e6cb;
+}
+
+.error-message {
+    background-color: #f8d7da; /* Light red */
+    color: #721c24; /* Dark red */
+    border: 1px solid #f5c6cb;
+}
+
+/* --- Auth Form Container and Tabs (For login_register.php) --- */
+.auth-form-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.auth-form-container h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #32527D;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.tab-buttons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #eee; /* Underline for the tabs */
+}
+
+.tab-button {
+    flex: 1; /* Make tabs take equal width */
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #666;
+    font-weight: 600;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    border-bottom: 2px solid transparent; /* Transparent border for inactive tabs */
+    text-align: center;
+}
+
+.tab-button:hover {
+    color: #4A90E2;
+}
+
+.tab-button.active {
+    color: #32527D;
+    border-bottom: 2px solid #32527D; /* Active tab underline */
+}
+
+/* Individual form group styles for auth forms */
+.auth-form-container .form-group {
+    text-align: left; /* Override center alignment of container */
+}
+
+.auth-form-container .form-group label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.auth-form-container input[type="email"],
+.auth-form-container input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.auth-form-container input[type="email"]:focus,
+.auth-form-container input[type="password"]:focus {
+    border-color: #4A90E2;
+    outline: none;
+}
+
+.auth-form-container .invalid-feedback {
+    color: #dc3545;
+    font-size: 0.85em;
+    margin-top: 5px;
+    display: block;
+}
+
+.auth-form-container input.is-invalid {
+    border-color: #dc3545;
+}
+
+.auth-form-container .btn-submit {
+    margin-top: 25px;
+    width: auto;
+    padding: 12px 30px;
+    display: inline-block;
+}
+
+.auth-form-container p {
+    font-size: 0.95em;
+    color: #666;
+}
+
+.auth-form-container p a {
+    color: #4A90E2;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.auth-form-container p a:hover {
+    text-decoration: underline;
+}
+
+
+/* --- Responsive Design General Adjustments --- */
+@media (max-width: 992px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .navbar .nav-links li {
+        margin-left: 15px;
+    }
+
+    .hero-section .container {
+        flex-direction: column; 
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-content {
+        max-width: 100%; /* Full width for content */
+        text-align: center;
+    }
+
+    .hero-image {
+        max-width: 80%; /* Adjust image size */
+    }
+
+    .features-grid {
+        justify-content: flex-start; /* Align left if scrolling is enabled */
+    }
+    .feature-item {
+        flex: 0 0 300px; /* Slightly reduce base size for tighter fit */
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar .nav-links {
+        display: none; /* Hide traditional nav links on small screens (can be replaced with mobile menu icon functionality) */
+    }
+
+    .navbar .mobile-menu-icon {
+        display: block; /* Show mobile menu icon */
+    }
+
+    .hero-content h1 {
+        font-size: 2.5em;
+    }
+
+    .hero-content p {
+        font-size: 1em;
+    }
+
+    .features-section h2 {
+        font-size: 2em;
+    }
+
+    .features-grid {
+        justify-content: flex-start;
+            }
+    .feature-item {
+        flex: 0 0 260px; /* Further reduce base size */
+        max-width: 260px;
+        padding: 25px; /* Slightly less padding */
+    }
+
+    footer .footer-content {
+        flex-direction: column; /* Stack columns vertically on smaller screens */
+        align-items: center;
+        text-align: center;
+    }
+
+    footer .footer-column {
+        min-width: 100%; /* Full width for columns */
+        margin-bottom: 30px; /* Space between stacked columns */
+    }
+
+    footer .footer-column:last-child {
+        margin-bottom: 0; /* No bottom margin for the last column */
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar .logo img {
+        height: 25px;
+    }
+    .navbar .logo span {
+        font-size: 1em;
+    }
+
+    .hero-section {
+        padding: 60px 0;
+    }
+    .hero-content h1 {
+        font-size: 2em;
+    }
+    .hero-content p {
+        font-size: 0.9em;
+    }
+    .btn-hero {
+        padding: 12px 25px;
+        font-size: 1em;
+    }
+
+    .features-section h2 {
+        font-size: 1.8em;
+    }
+
+    /* Force features side-by-side even on 480px, definitely causing horizontal scroll */
+    .features-grid {
+        justify-content: flex-start;
+    }
+    .feature-item {
+    flex: 0 0 240px; /* Smallest practical size, will definitely scroll */
+    max-width: 240px;
+    padding: 20px;
+    }
+
+    footer {
+        padding: 30px 0 15px;
+    }
+    footer .footer-column h3 {
+        font-size: 1.1em;
+    }
+}
+//admin styles
+.admin-sidebar {
+            width: 250px;
+            float: left;
+            padding: 20px;
+            background-color: #f4f4f4;
+            min-height: calc(100vh - 150px); /* Adjust based on header/footer height */
+        }
+        .admin-sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+        .admin-sidebar ul li a {
+            display: block;
+            padding: 10px 0;
+            color: #333;
+            text-decoration: none;
+            border-bottom: 1px solid #eee;
+        }
+        .admin-sidebar ul li a:hover,
+        .admin-sidebar ul li.active a {
+            color: #007bff;
+        }
+        .admin-content {
+            margin-left: 270px;
+            padding: 20px;
+        }
+        .admin-content h2 {
+            margin-top: 0;
+        }
+        .admin-dashboard-widgets {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .widget-card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+

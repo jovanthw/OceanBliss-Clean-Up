@@ -1,0 +1,441 @@
+/* General Body Styles for Events Page */
+body {
+    margin: 0;
+    font-family: 'Open Sans', Arial, sans-serif;
+    background-color: #f4f7f6; /* Light grey background */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Header/Navbar (Copied/Adapted from style.css for consistency) --- */
+.navbar {
+    background-color: #FFFFFF; /* White background for events page header */
+    color: #32527D; /* Dark blue text color */
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05); /* Subtle shadow */
+}
+
+.navbar .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .logo img {
+    height: 30px; /* Adjust logo size */
+    margin-right: 10px;
+}
+
+.navbar .logo span {
+    font-weight: bold;
+    font-size: 1.2em;
+    letter-spacing: 0.5px;
+    color: #32527D; /* Logo text color */
+}
+
+.navbar .nav-links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-left: 30px;
+}
+
+.navbar .nav-links a {
+    color: #32527D; /* Dark blue link color */
+    text-decoration: none;
+    font-size: 1em;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-links a:hover {
+    color: #4A90E2; /* Lighter blue on hover */
+}
+
+.mobile-menu-icon {
+    display: none; /* Hidden by default on desktop */
+}
+
+/* --- Events Page Specific Styles --- */
+.events-page-container {
+    max-width: 900px; /* Max width for content area */
+    margin: 40px auto; /* Spacing from header and center alignment */
+    padding: 0 20px;
+}
+
+.events-header {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping */
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.filter-search-row {
+    flex-basis: 100%; /* Takes full width above h1 and button initially */
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 20px; /* Space between this row and the title/add button */
+}
+
+.filter-search-group {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden; /* Contains the border-radius */
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.filter-button {
+    background-color: #f0f0f0;
+    border: none;
+    padding: 10px 15px;
+    font-size: 0.95em;
+    font-weight: 600;
+    color: #555;
+    cursor: pointer;
+    border-right: 1px solid #ccc;
+}
+
+.search-input {
+    border: none;
+    padding: 10px 15px;
+    font-size: 0.95em;
+    outline: none;
+    flex-grow: 1; /* Allows search input to take available space */
+}
+
+.search-input:focus {
+    background-color: #fdfdfd;
+}
+
+.search-icon-button {
+    background-color: #f0f0f0;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.search-icon-button img {
+    height: 18px; /* Adjust icon size */
+    width: 18px;
+}
+
+
+.page-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5em;
+    color: #32527D;
+    margin: 0; /* Reset default margins */
+    flex-grow: 1; /* Allows title to take available space */
+    text-align: left;
+}
+
+.btn-add-event {
+    background-color: #4A90E2; /* Blue color for Add Event button */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-add-event:hover {
+    background-color: #357ABD;
+}
+
+/* Events List and Cards */
+.events-list {
+    display: flex;
+    flex-direction: column; /* Stack event cards vertically */
+    gap: 20px; /* Space between event cards */
+}
+
+.event-card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); /* Subtle shadow for cards */
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* Align details and actions at the top */
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.event-details {
+    flex-grow: 1;
+    max-width: calc(100% - 180px); /* Leave space for buttons */
+    text-align: left;
+}
+
+.event-details h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.6em;
+    color: #32527D;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.event-details .event-date {
+    font-size: 0.95em;
+    color: #666;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.event-details .event-description {
+    font-size: 1em;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+.event-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px; /* Adjust spacing from details above */
+    flex-shrink: 0; /* Prevent buttons from shrinking */
+}
+
+.btn-edit,
+.btn-delete {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    white-space: nowrap; /* Prevent button text from wrapping */
+}
+
+.btn-edit {
+    background-color: #4A90E2; /* Blue for Edit */
+    color: white;
+}
+
+.btn-edit:hover {
+    background-color: #357ABD;
+}
+
+.btn-delete {
+    background-color: #e74c3c; /* Red for Delete */
+    color: white;
+}
+
+.btn-delete:hover {
+    background-color: #c0392b;
+}
+
+/* Styles for Add/Edit Event Forms */
+.event-form {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    margin-top: 30px;
+    text-align: left; /* Align form elements to the left */
+}
+
+.event-form .form-group {
+    margin-bottom: 20px;
+}
+
+.event-form label {
+    display: block;
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.event-form input[type="text"],
+.event-form input[type="date"],
+.event-form textarea {
+    width: calc(100% - 24px); /* Account for padding */
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-form input[type="text"]:focus,
+.event-form input[type="date"]:focus,
+.event-form textarea:focus {
+    border-color: #4A90E2;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+.event-form textarea {
+    resize: vertical; /* Allow vertical resizing of textarea */
+    min-height: 100px;
+}
+
+.btn-cancel {
+    background-color: #f0f0f0; /* Light grey for cancel button */
+    color: #555;
+    padding: 12px 25px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none; /* For the <a> tag */
+    display: inline-block; /* Allow it to sit next to submit button */
+    margin-left: 15px; /* Space from submit button */
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-cancel:hover {
+    background-color: #e0e0e0;
+    color: #333;
+    border-color: #999;
+}
+
+/* Ensure the main form buttons (Create/Update) retain their full width if needed */
+.event-form .btn-add-event,
+.event-form .btn-edit {
+    display: inline-block; /* Adjust if you want them side-by-side with cancel */
+    width: auto; /* Allow width to shrink to content */
+    padding: 12px 25px;
+}
+
+/* For messages on forms and the main events page */
+.success-message,
+.error-message {
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 0.95em;
+    text-align: center;
+}
+
+.success-message {
+    background-color: #e6ffe6;
+    color: green;
+    border: 1px solid green;
+}
+
+.error-message {
+    background-color: #ffe6e6;
+    color: red;
+    border: 1px solid red;
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .navbar .nav-links {
+        display: none; /* Hide traditional nav links */
+    }
+
+    .navbar .mobile-menu-icon {
+        display: block; /* Show mobile menu icon */
+    }
+
+    .events-header {
+        flex-direction: column;
+        align-items: flex-start; /* Align items to the left when stacked */
+        gap: 15px;
+    }
+
+    .filter-search-row {
+        flex-direction: column;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .filter-search-group {
+        width: 100%;
+        flex-direction: column; /* Stack filter/search inputs */
+    }
+
+    .filter-button {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #ccc;
+    }
+
+    .search-input {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #ccc;
+    }
+    .search-input:last-of-type {
+        border-bottom: none; /* Remove border for the last input in the group */
+    }
+
+    .search-icon-button {
+        width: 100%;
+        padding: 12px; /* Adjust padding for full width button */
+    }
+
+    .page-title {
+        text-align: center;
+        width: 100%;
+        font-size: 2em;
+    }
+
+    .btn-add-event {
+        width: 100%;
+        margin-top: 10px; /* Space from title */
+    }
+
+    .event-card {
+        flex-direction: column;
+        align-items: stretch; /* Stretch items to fill card width */
+        padding: 20px;
+    }
+
+    .event-details {
+        max-width: 100%;
+        margin-bottom: 20px; /* Space between details and buttons */
+    }
+
+    .event-actions {
+        width: 100%;
+        justify-content: center; /* Center buttons when stacked */
+    }
+}
+
+@media (max-width: 480px) {
+    .events-page-container {
+        margin-top: 20px;
+    }
+
+    .event-details h2 {
+        font-size: 1.4em;
+    }
+
+    .event-actions {
+        flex-direction: column;
+    }
+
+    .event-form .btn-add-event,
+    .event-form .btn-edit,
+    .btn-cancel {
+        display: block; /* Stack buttons on very small screens */
+        width: 100%;
+        margin-left: 0;
+        margin-bottom: 10px; /* Space between stacked buttons */
+    }
+}
